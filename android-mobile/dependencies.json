@@ -1,0 +1,51 @@
+[
+  {
+    "name": "OkHttp",
+    "version": "5.0.0-alpha.14",
+    "license": "Apache-2.0",
+    "url": "https://repo.maven.apache.org/maven2/com/squareup/okhttp3/okhttp/5.0.0-alpha.14/okhttp-5.0.0-alpha.14.jar",
+    "sha256": "f0e3ffcbba6744ab4918a55aa32ff4f408fcd21e45ab8bd5f7883a1793b2a253"
+  },
+  {
+    "name": "Okio",
+    "version": "3.9.0",
+    "license": "Apache-2.0",
+    "url": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.9.0/okio-jvm-3.9.0.jar",
+    "sha256": "ddc386ff14bd25d5c934167196eaf45b18de4f28e1c55a4db37ae594cbfd37e4"
+  },
+  {
+    "name": "Gson",
+    "version": "2.10.1",
+    "license": "Apache-2.0",
+    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar",
+    "sha256": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593"
+  },
+  {
+    "name": "jsoup",
+    "version": "1.18.3",
+    "license": "MIT",
+    "url": "https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.18.3/jsoup-1.18.3.jar",
+    "sha256": "5be1ccd3228ae5fd6eed1bd6d827bac2bc65b91c20e9957d16ea65f739f15302"
+  },
+  {
+    "name": "wrapper-android",
+    "version": "3.2.3",
+    "license": "Apache-2.0",
+    "url": "https://repo.maven.apache.org/maven2/wang/harlon/quickjs/wrapper-android/3.2.3/wrapper-android-3.2.3.aar",
+    "sha256": "b1d0c550818f07e411b6e6f0eb21b28d83ed2e227d6129395be9e5a2167f4f0c"
+  },
+  {
+    "name": "wrapper-java",
+    "version": "3.2.3",
+    "license": "Apache-2.0",
+    "url": "https://repo.maven.apache.org/maven2/wang/harlon/quickjs/wrapper-java/3.2.3/wrapper-java-3.2.3.jar",
+    "sha256": "2f795c28787ecf77b7081fdc9764ce75dc7f9d39402c56b09161625d3ce97de3"
+  },
+  {
+    "name": "ZXing core",
+    "version": "3.5.3",
+    "license": "Apache-2.0",
+    "url": "https://repo.maven.apache.org/maven2/com/google/zxing/core/3.5.3/core-3.5.3.jar",
+    "sha256": "8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82"
+  }
+]
