@@ -18,6 +18,12 @@
 
 ---
 
+
+## 界面预览
+
+<p align="center"><img src="screenshots/yingshitv-preview.webp" alt="影音视界 · TV 版界面预览" width="92%" /></p>
+
+
 ## 为什么大屏观影选它
 
 ### 专为客厅 10 英尺视距与遥控器重构的交互
