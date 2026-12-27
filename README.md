@@ -1,7 +1,7 @@
 # 影音视界 TV · yingshitv
 
 <p align="center">
-  <img src="docs/images/brand-horizontal-dark.png" width="420" alt="影音视界品牌横幅" />
+  <img src="docs/images/yingshijie-ooook-logo.png" width="620" alt="影视界 OO0OK.CN" />
 </p>
 
 <p align="center"><b>为大屏与遥控器而生的极致观影体验 —— 4K 原画 · 极速选片 · 无感多端同步</b></p>
